@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://poloshem.github.io/LLC/sitemap.xml
+Sitemap: https://llc.co.ke/sitemap.xml
