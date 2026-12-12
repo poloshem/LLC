@@ -6,7 +6,7 @@
     dataset: 'production',
     apiVersion: '2025-02-19',
     upcomingEvents: [
-      {date: '2026-12-04', slug: 'youth-conference'}
+      {date: '2026-12-16', slug: 'youth-conference'}
     ]
   };
 }());
